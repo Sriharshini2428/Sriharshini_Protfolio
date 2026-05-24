@@ -1,114 +1,100 @@
-# Alex Chen — Developer Portfolio
+Sriharshini Ragini
 
-A production-ready, single-page developer portfolio built with **React 18**, **Tailwind CSS v3**, and **Framer Motion v11**. Features cinematic animations, glassmorphism design, and Awwwards-level quality.
+Computer Science Engineering Student | Aspiring Software Developer
 
-![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
-![Tailwind](https://img.shields.io/badge/Tailwind-3-38BDF8?logo=tailwindcss)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)
+📍 Adarshanagar, Korutla, Jagityal - 505326
+📧 raginisriharshini@gmail.com
+🔗 LinkedIn
+🔗 GitHub
 
-## ✨ Features
+About Me
 
-- **Cinematic Hero** — Particle system, floating orbs, typewriter effect, staggered load sequence
-- **Glassmorphism Design** — Dark theme with frosted glass cards, gradient borders, and glow effects
-- **Smooth Animations** — Scroll-triggered reveals, 3D tilt cards, spring physics cursor
-- **Fully Responsive** — Optimized for 375px to 1920px+ viewports
-- **Accessible** — Semantic HTML, ARIA labels, keyboard navigation, reduced motion support
-- **Performance** — Lazy-loaded sections, canvas particle system with RAF, tree-shaken imports
-- **SEO Ready** — Meta tags, Open Graph, Twitter cards, proper heading hierarchy
+Motivated Computer Science Engineering student with hands-on experience in software development, web technologies, and problem solving. Skilled in Java, Python, React.js, DBMS, and modern development tools with a strong interest in building scalable applications and learning emerging technologies.
 
-## 🚀 Quick Start
+Technical Skills
+Programming Languages
+Java
+Python
+C
+SQL
+JavaScript
+Web Technologies
+HTML5
+CSS3
+React.js
+Databases
+MySQL
+Core Concepts
+Data Structures
+DBMS
+Operating Systems
+Computer Networks
+Object-Oriented Programming (OOP)
+Soft Skills
+Communication
+Teamwork
+Leadership
+Problem Solving
+Critical Thinking
+Education
+B.Tech in Computer Science and Engineering
 
-```bash
-# Install dependencies
-npm install
+Sreenidhi Institute of Science and Technology
+2023 – Present | CGPA: 9.37
 
-# Start dev server
-npm run dev
+Intermediate (10+2)
 
-# Build for production
-npm run build
+Maastro Junior College
+2021 – 2023 | Marks: 979/1000
 
-# Preview production build
-npm run preview
-```
+Experience
+Web Development Intern — SkillCraft Technology
 
-## 📁 Project Structure
+📅 Oct 2025 – Nov 2025 | Remote
 
-```
-src/
-├── animations/
-│   └── variants.js          # Reusable Framer Motion animation variants
-├── components/
-│   ├── layout/
-│   │   ├── Navbar.jsx       # Fixed nav with scroll spy & mobile menu
-│   │   ├── Footer.jsx       # Minimal footer with social links
-│   │   └── Layout.jsx       # Root wrapper (cursor, glow, back-to-top)
-│   ├── sections/
-│   │   ├── Hero.jsx         # Full-screen hero with particles
-│   │   ├── About.jsx        # Bio, stats, and timeline
-│   │   ├── Skills.jsx       # Filterable skill grid with progress bars
-│   │   ├── Projects.jsx     # Project cards with 3D tilt & modal
-│   │   ├── Experience.jsx   # Vertical timeline with scroll animation
-│   │   ├── Achievements.jsx # Certifications & badge grid
-│   │   └── Contact.jsx      # Contact form with validation
-│   └── ui/
-│       ├── AnimatedCursor.jsx # Custom dot + ring cursor
-│       ├── BrandIcons.jsx     # GitHub, LinkedIn, Twitter SVG icons
-│       ├── GlowCard.jsx       # Mouse-tracking glow card
-│       ├── Modal.jsx          # Animated fullscreen modal
-│       ├── ParticleField.jsx  # Canvas particle system
-│       ├── ScrollProgress.jsx # Top scroll progress bar
-│       └── TypeWriter.jsx     # Typing effect component
-├── data/
-│   ├── achievements.js      # Certifications & stats
-│   ├── experience.js        # Work experience & timeline
-│   ├── projects.js          # Project details & tech stacks
-│   └── skills.js            # Skills by category with levels
-├── hooks/
-│   ├── useInView.js         # IntersectionObserver hook
-│   ├── useMousePosition.js  # Mouse tracking hook
-│   └── useScrollProgress.js # Page scroll progress hook
-├── utils/
-│   └── constants.js         # Nav links, social URLs, personal info
-├── App.jsx                  # Root component with lazy loading
-├── index.css                # Tailwind + custom component styles
-└── main.jsx                 # Entry point
-```
+Developed responsive web pages using HTML, CSS, and JavaScript.
+Built reusable frontend components and improved UI responsiveness.
+Projects
+Resume Analyzer
 
-## 🎨 Replacing Dummy Data
+Technologies: HTML, CSS, JavaScript
 
-All content is centralized in the `src/data/` and `src/utils/constants.js` files:
+Developed an intelligent resume screening application using TF-IDF based scoring.
+Implemented resume ranking and skill analysis based on job description relevance.
+Bus Reservation System
 
-1. **Personal info** — Edit `src/utils/constants.js` (name, roles, email, links)
-2. **Projects** — Edit `src/data/projects.js` (add/remove/modify projects)
-3. **Skills** — Edit `src/data/skills.js` (update categories and proficiency levels)
-4. **Experience** — Edit `src/data/experience.js` (jobs, education, timeline)
-5. **Achievements** — Edit `src/data/achievements.js` (certifications, stats)
-6. **Resume** — Place your PDF at `public/resume.pdf`
+Technologies: DBMS, SQL, MySQL
 
-## 🚢 Deploy to Vercel
+Designed a database-driven reservation system for managing schedules and bookings.
+Implemented seat availability and booking management features.
+Portfolio Website
 
-### Option 1: Git Integration
-1. Push your repo to GitHub
-2. Import at [vercel.com/new](https://vercel.com/new)
-3. Vercel auto-detects Vite — just click Deploy
+Technologies: React.js, HTML, CSS, JavaScript
 
-### Option 2: CLI
-```bash
-npm i -g vercel
-vercel
-```
+Developed a responsive personal portfolio website.
+Showcased projects, certifications, and technical skills.
+Computer Networks Simulation
 
-## 🛠 Tech Stack
+Technologies: Java
 
-| Technology | Purpose |
-|---|---|
-| React 18 | UI components with hooks |
-| Tailwind CSS v3 | Utility-first styling |
-| Framer Motion v11 | Animations & transitions |
-| Lucide React | UI icons |
-| Vite | Build tool & dev server |
+Built a simulator for Star, Ring, and Bus topologies.
+Implemented Class C IP validation and topology simulation concepts.
+Certifications
+Java (Basic) Certification — HackerRank
+AI Fundamentals — IBM SkillsBuild
+Data Analytics Essentials — Cisco Networking Academy
+Python NPTEL Certification
+Cambridge English Certification
+Leadership & Activities
+NSS Volunteer
+Documentation Lead — Technidhi 2026 Event
+Goals
+Improve problem-solving and development skills
+Build scalable real-world applications
+Explore AI, Machine Learning, and Full Stack Development
+Contribute to innovative software projects
+Connect With Me
 
-## 📄 License
+📧 Email: raginisriharshini@gmail.com
 
-MIT © Alex Chen
+🔗 LinkedIn Profile
